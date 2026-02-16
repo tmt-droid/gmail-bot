@@ -2,5 +2,6 @@ node_modules/
 token.json
 credentials.json
 .env
-
+peopleBlocks.txt
+message.txt
 
